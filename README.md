@@ -2,7 +2,7 @@
 
 📖 **深入了解架构原理**：[点击查看架构设计文档](docs/DESIGN_DOC.md)
 
-![](https://img.shields.io/maven-central/v/io.github.renhao-wan/biz-log-spring-boot-starter) [![Java CI with Maven](https://github.com/Renhao-Wan/biz-log/actions/workflows/maven.yml/badge.svg)](https://github.com/Renhao-Wan/biz-log/actions/workflows/maven.yml) ![Java](https://img.shields.io/badge/Java-17+-blue.svg) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![](https://img.shields.io/maven-central/v/io.github.renhao-wan/biz-log-spring-boot-starter) [![Java CI with Maven](https://github.com/Renhao-Wan/biz-log/actions/workflows/maven.yml/badge.svg)](https://github.com/Renhao-Wan/biz-log/actions/workflows/maven.yml) ![Java](https://img.shields.io/badge/Java-17+-blue.svg) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen.svg) [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 ## 1. 项目介绍
 
