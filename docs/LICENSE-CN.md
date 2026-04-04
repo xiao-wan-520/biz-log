@@ -41,7 +41,7 @@
 
 ---
 
-- 英文官方原文：[LICENSE](./LICENSE)
+- 英文官方原文：[LICENSE](../LICENSE)
 - Apache 官方许可证地址：http://www.apache.org/licenses/LICENSE-2.0
 
 *Content was rephrased for compliance with licensing restrictions.*
