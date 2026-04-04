@@ -6,7 +6,7 @@
 
     <groupId>io.github.renhao-wan</groupId>
     <artifactId>biz-log-parent</artifactId>
-    <version>0.0.3</version>
+    <version>0.0.4</version>
     <packaging>pom</packaging>
     <modules>
         <module>biz-log-core</module>
@@ -44,7 +44,7 @@
     </scm>
 
     <properties>
-        <bizlog.version>0.0.3</bizlog.version>
+        <bizlog.version>0.0.4</bizlog.version>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
